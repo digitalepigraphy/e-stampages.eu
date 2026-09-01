@@ -1,0 +1,422 @@
+<!DOCTYPE html><html lang="fr">    <head>
+        <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">        <link rel="shortcut icon" href="/e-stampages.eu/themes/E-stampages/asset/img/favicon.ico?v=1.1.2" type="image/x-icon"/>
+        <title>Thermos · E-stampages</title>        <link href="/e-stampages.eu/fonts.googleapis.com/css" media="screen" rel="stylesheet" type="text/css">
+<link href="/e-stampages.eu/application/asset/css/user-bar.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/e-stampages.eu/application/asset/css/iconfonts.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/e-stampages.eu/modules/Mapping/asset/vendor/leaflet/leaflet.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/e-stampages.eu/modules/Mapping/asset/vendor/leaflet.markercluster/MarkerCluster.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/e-stampages.eu/modules/Mapping/asset/vendor/leaflet.markercluster/MarkerCluster.Default.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/e-stampages.eu/modules/Mapping/asset/vendor/leaflet.groupedlayercontrol/leaflet.groupedlayercontrol.min.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/e-stampages.eu/modules/Search/asset/css/search.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/e-stampages.eu/themes/E-stampages/asset/css/style.css" media="screen" rel="stylesheet" type="text/css">                    
+            <script type="text/javascript" src="/e-stampages.eu/ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+            <script type="text/javascript" src="/e-stampages.eu/omeka/application/asset/js/global.js"></script>
+            <script type="text/javascript" src="/e-stampages.eu/omeka/themes/estampage/asset/js/centerrow.js"></script>
+            <script type="text/javascript" src="/e-stampages.eu/omeka/themes/estampage/asset/js/lightgallery.min.js"></script>
+            <script type="text/javascript" src="/e-stampages.eu/omeka/themes/estampage/asset/js/lightslider.min.js"></script>    </head>
+
+    </head>
+
+    <body class="item resource browse page">        
+
+        <header>
+                                    <a href="/e-stampages.eu/s/e-stampages" class="site-title"><h1><span class="title">E-stampages</span></h1></a>
+            
+                                  
+ <div id="search">
+<form action="/e-stampages.eu/s/e-stampages/item" id="search-form">
+    <input type="text" name="search" value="" placeholder="Recherche">
+    <button type="submit">OK</button>
+</form>
+</div>        </header>
+  	<nav id="primary_nav_wrap">
+                <ul class="navigation">
+    <li>
+        <a href="/e-stampages.eu/s/e-stampages/page/accueil.html">Accueil</a>
+    </li>
+    <li>
+        <a href="/e-stampages.eu/s/e-stampages/page/projet.html">Le projet</a>
+    </li>
+    <li>
+        <a href="/e-stampages.eu/s/e-stampages/page/les_collections.html">Les collections</a>
+        <ul>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/collection_efa.html">Histoire de la collection de l&#039;EFA</a>
+                <ul>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/coll_EFA.html">Toute la collection de l&#039;EFA</a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/collection_hisoma.html">Histoire de la collection d&#039;HiSoMA</a>
+                <ul>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/coll_HiSoMA.html">Toute la collection d&#039;HiSoMA</a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/collection_venise.html">Histoire de la collection de Ca&#039; Foscari</a>
+                <ul>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/coll_venise.html">Toute la collection de Ca&#039; Foscari</a>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+    </li>
+    <li class="active">
+        <a href="/e-stampages.eu/s/e-stampages/page/browse-by-site.html">Les estampages par provenance</a>
+        <ul>
+            <li class="active">
+                <a href="/e-stampages.eu/s/e-stampages/page/grece_centre-ouest.html">Grèce du Centre-Ouest</a>
+                <ul>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/collection_agrinion.html">Agrinion</a>
+                    </li>
+                    <li class="active">
+                        <a href="/e-stampages.eu/s/e-stampages/page/collection_thermos.html">Thermos</a>
+                    </li>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/collection_thyrreion.html">Thyrreion</a>
+                    </li>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/gco-altri_siti.html">Kallipolis - Kalydon - Naupaktos</a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/collection_thasos.html">Thasos</a>
+                <ul>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/thasos_ville.html">cité intra-muros</a>
+                    </li>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/chora_insulaire.html">territoire insulaire</a>
+                    </li>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/thasos_chronologie.html">tri selon la chronologie</a>
+                    </li>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/thasos_categories_textes.html">tri par catégorie d&#039;inscription</a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/varia_greece.html">Grèce - provenances diverses</a>
+            </li>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/sicile.html">Sicile </a>
+            </li>
+        </ul>
+    </li>
+    <li>
+        <a href="/e-stampages.eu/s/e-stampages/page/query.html">Parcourir toutes les collections</a>
+        <ul>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/tout_texte.html">selon typologie textuelle</a>
+            </li>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/tout_support.html">selon typologie du support</a>
+            </li>
+        </ul>
+    </li>
+    <li>
+        <a href="/e-stampages.eu/s/e-stampages/page/bibliographie.html">Bibliographie &amp; liens web</a>
+        <ul>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/biblio-projet.html">Bibliographie - Projet E-stampages</a>
+            </li>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/biblio-cego.html">Bibliographie - Grèce du Centre-Ouest</a>
+                <ul>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/gco_biblio_SEG.html">Notices du SEG</a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/biblio-thasos.html">Bibliographie - Thasos</a>
+                <ul>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/thasos_biblio_articles.html">Monographies et articles</a>
+                    </li>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/thasos_biblio_SEG.html">Notices du SEG</a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/bib_varia.html">Bibliographie - Varia Grèce et Sicile</a>
+                <ul>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/varia_biblio_SEG.html">Notices du SEG</a>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+    </li>
+</ul>            </nav>
+	     
+        <main>
+                        
+        <nav class="breadcrumbs"><a href="/e-stampages.eu/s/e-stampages/page/browse-by-site.html">Les estampages par provenance</a> &gt; <a href="/e-stampages.eu/s/e-stampages/page/grece_centre-ouest.html">Grèce du Centre-Ouest</a> &gt; Thermos</nav>
+    
+    
+<div class="blocks">
+    <h2>Thermos</h2><div class="mapping-map" style="height:500px;" data-markers="[]" data-data="{&quot;bounds&quot;:&quot;21.438100985513714,38.517280439524875,21.78417032145121,38.59782213714687&quot;,&quot;wms&quot;:[]}"></div>
+
+<h2>I calchi di Termo</h2>
+
+<div>La collezione veneziana dei calchi di Termo ammonta a 94 esemplari (di cui 60 pubblicati online), nella stragrande maggioranza relativi a testi epigrafici – conservati presso il <a href="https://gazetteer.dainst.org/place/2100641" target="_blank" rel="noreferrer noopener">Museo archeologico di Thermos</a> o <em>in situ</em> – rinvenuti e censiti successivamente all’edizione delle iscrizioni etoliche di G. Klaffenbach <a href="https://epigraphy.packhum.org/book/9?location=1" target="_blank" rel="noreferrer noopener">(<span style="font-style:italic;">IG</span> IX I<sup>2</sup></a> 1, 1932),  e poi editi fra il 1994 e il 2012 (<a href="/e-stampages.eu/s/e-stampages/item/3790.html" target="_blank" rel="noreferrer noopener">Antonetti 1994</a> ; <a href="/e-stampages.eu/s/e-stampages/item/3789.html" target="_blank" rel="noreferrer noopener">Antonetti 1999 </a>; <a href="/e-stampages.eu/s/e-stampages/item/1481.html" target="_blank" rel="noreferrer noopener">Antonetti &amp; Cavalli ZPE 2012</a>). L’ectipoteca veneziana completa in tal senso quella delle <em>Inscriptiones Graecae</em> della Berlin-Brandenburgische Akademie der Wissenschaften che rimane il principale riferimento per la documentazione della tradizione epigrafica regionale.</div>
+
+<div> </div>
+
+<div>I calchi riflettono puntualmente le caratteristiche del patrimonio epigrafico locale che proviene tutto, con rarissime eccezioni, dalla capitale politica del <em>koinon</em> etolico e presenta perciò un’omologia di fondo di natura cronologica, datandosi all’età ellenistica, e tipologica, poiché manifesta nella scrittura pubblica la volontà politica e diplomatica della Lega etolica attraverso decreti, dediche e iscrizioni onorarie.</div>
+<h2>Les estampages de Thermos</h2>
+
+<div>La collection vénitienne des estampages de Thermos compte 94 exemplaires, dont 60 sont ici publiés en ligne. Dans leur grande majorité, ils concernent des textes épigraphiques - conservés au <a href="https://gazetteer.dainst.org/place/2100641" target="_blank" rel="noreferrer noopener">Musée archéologique de Thermos</a> ou <em>in situ</em> – qui furent retrouvés et enregistrés après l'édition des inscriptions étoliennes de Klaffenbach <a href="https://epigraphy.packhum.org/book/9?location=1" target="_blank" rel="noreferrer noopener">(<span style="font-style:italic;">IG</span> IX I<sup>2</sup></a> 1, 1932) et furent publiés entre 1994 et 2012 (<a href="/e-stampages.eu/s/e-stampages/item/3790.html" target="_blank" rel="noreferrer noopener">Antonetti 1994</a> ; <a href="/e-stampages.eu/s/e-stampages/item/3789.html" target="_blank" rel="noreferrer noopener">Antonetti 1999</a> ; <a href="/e-stampages.eu/s/e-stampages/item/1481.html" target="_blank" rel="noreferrer noopener">Antonetti &amp; Cavalli ZPE 2012</a>). De ce fait, l'ectipothèque vénitienne complète celle des <em>Inscriptiones Graecae </em>de la Berlin-Brandenburgische Akademie der Wissenschaften, qui reste la principale référence pour la documentation de la tradition épigraphique de cette région.</div>
+
+<div> </div>
+
+<div>Les estampages reflètent fidèlement les caractéristiques du patrimoine épigraphique local qui provient, à de très rares exceptions près, de la capitale politique du <em>koinon</em> étolien. Cet ensemble est très homogène du point de vue chronologique, puisqu’il date de l’époque hellénistique, et typologique, puisqu’il manifeste par l’écriture publique la volonté politique et diplomatique de la Ligue étolienne, s’exprimant par des décrets, des dédicaces et des inscriptions honorifiques.</div>
+<h2 style="font-style:italic;">Liens vers d'autres ressources</h2>
+
+<p><a href="https://gazetteer.dainst.org/place/2362529" target="_blank" rel="noreferrer noopener">Vers l'index géographique du DAI</a></p>
+
+<p><a href="https://topostext.org/place/386217SThe" target="_blank" rel="noreferrer noopener">Vers ToposText</a></p>
+
+<p> </p>
+
+<hr/><div class="preview-block">
+
+
+        
+    
+<h2>La collection des estampages par numéro d'inventaire</h2>
+<!--
+<ul class="resource-list preview">
+    <li class="item resource">
+        <a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;5593"><img title="THERMOS&#x20;-&#x20;Blocco&#x20;architettonico&#x20;con&#x20;decreto&#x20;di&#x20;prossenia&#x20;della&#x20;federazione&#x20;etolica" src="https&#x3A;&#x2F;&#x2F;www.e-stampages.eu&#x2F;files&#x2F;medium&#x2F;39eeb13ff6ff70c7f03f1a09dc1d7ed021016b13.jpg" alt=""></a>        <h4><a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;5593">THERMOS - Blocco architettonico con decreto di prossenia della federazione etolica</a></h4>
+                <div class="description">numero di inventario</div>
+            </li>
+    <li class="item resource">
+        <a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;5594"><img title="THERMOS&#x20;-&#x20;Stele&#x20;con&#x20;due&#x20;decreti&#x20;di&#x20;prossenia&#x20;e&#x20;isopoliteia&#x20;della&#x20;federazione&#x20;etolica" src="https&#x3A;&#x2F;&#x2F;www.e-stampages.eu&#x2F;files&#x2F;medium&#x2F;54c3a1688720c50bec6a5f788e6504c36be8b3ce.jpg" alt=""></a>        <h4><a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;5594">THERMOS - Stele con due decreti di prossenia e isopoliteia della federazione etolica</a></h4>
+                <div class="description">numero di inventario</div>
+            </li>
+    <li class="item resource">
+        <a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;5595"><img title="THERMOS&#x20;-&#x20;Stele&#x20;con&#x20;dedica&#x20;di&#x20;una&#x20;associazione&#x20;religiosa&#x20;a&#x20;Dioniso&#x20;&#x20;" src="https&#x3A;&#x2F;&#x2F;www.e-stampages.eu&#x2F;files&#x2F;medium&#x2F;7737f138b11dede546eb9669ce765b9a82d80a50.jpg" alt=""></a>        <h4><a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;5595">THERMOS - Stele con dedica di una associazione religiosa a Dioniso  </a></h4>
+                <div class="description">numero di inventario</div>
+            </li>
+    <li class="item resource">
+        <a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;5596"><img title="THERMOS&#x20;-&#x20;Blocco&#x20;architettonico&#x20;con&#x20;due&#x20;decreti&#x20;di&#x20;prossenia&#x20;della&#x20;federazione&#x20;etolica" src="https&#x3A;&#x2F;&#x2F;www.e-stampages.eu&#x2F;files&#x2F;medium&#x2F;0c5933a0816f02a380b00ecd903b263b38bf485f.jpg" alt=""></a>        <h4><a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;5596">THERMOS - Blocco architettonico con due decreti di prossenia della federazione etolica</a></h4>
+                <div class="description">numero di inventario</div>
+            </li>
+    <li class="item resource">
+        <a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;5597"><img title="THERMOS&#x20;-&#x20;Stele&#x20;con&#x20;decreto&#x20;di&#x20;politeia&#x20;della&#x20;federazione&#x20;etolica" src="https&#x3A;&#x2F;&#x2F;www.e-stampages.eu&#x2F;files&#x2F;medium&#x2F;7f20027db60641fa598307f1879657769dbe9ee2.jpg" alt=""></a>        <h4><a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;5597">THERMOS - Stele con decreto di politeia della federazione etolica</a></h4>
+                <div class="description">numero di inventario, note</div>
+            </li>
+    <li class="item resource">
+        <a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;5598"><img title="THERMOS&#x20;-&#x20;Stele&#x20;con&#x20;decreto&#x20;onorario" src="https&#x3A;&#x2F;&#x2F;www.e-stampages.eu&#x2F;files&#x2F;medium&#x2F;3641eebe63ed5e05f990b843b3b56218c54f529a.jpg" alt=""></a>        <h4><a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;5598">THERMOS - Stele con decreto onorario</a></h4>
+                <div class="description">numero di inventario, note</div>
+            </li>
+</ul>
+    
+    -->
+    
+    <div class="browse-list-wrapper">
+        <div class="browse-list">
+           
+          <!--  <div class="search-results-header">
+
+</div>
+          -->
+            
+        
+            <!-- 
+            
+                    'title' => sprintf($this->translatePlural('%s item', '%s items', $totalCount), $totalCount),
+               
+            -->
+            <h3></h3>
+
+<div class="resource-list">
+    
+<? echo $resourceUrl?>
+<div class="item">
+        <div class="resource-thumbnail">
+           
+                    <a href="/e-stampages.eu/s/e-stampages/item/5593.html"><img title="https://www.nakala.fr/data/11280/b3f92944" alt="image/png thumbnail" src="/e-stampages.eu/files/square/39eeb13ff6ff70c7f03f1a09dc1d7ed021016b13.jpg"></a>            </div>
+    
+    <div class="resource-metadata">
+                <h4>
+                                                            
+            
+            
+                                    <a href="/e-stampages.eu/s/e-stampages/item/5593.html">THERMOS - Blocco architettonico con decreto di prossenia della federazione etolica</a><br/>
+                        Thermos 12 <br/>
+                                    <a class="resource-link" href="/e-stampages.eu/s/e-stampages/item/2183.html"><span class="resource-name">Antonetti, Claudia </span></a> <br/>
+                       
+                        1981-1983<br/>
+                    </h4>
+            </div>
+    </div>
+
+<? echo $resourceUrl?>
+<div class="item">
+        <div class="resource-thumbnail">
+           
+                    <a href="/e-stampages.eu/s/e-stampages/item/5594.html"><img title="https://www.nakala.fr/data/11280/e0442378" alt="image/png thumbnail" src="/e-stampages.eu/files/square/54c3a1688720c50bec6a5f788e6504c36be8b3ce.jpg"></a>            </div>
+    
+    <div class="resource-metadata">
+                <h4>
+                                                            
+            
+            
+                                    <a href="/e-stampages.eu/s/e-stampages/item/5594.html">THERMOS - Stele con due decreti di prossenia e isopoliteia della federazione etolica</a><br/>
+                        Thermos 13 <br/>
+                                    <a class="resource-link" href="/e-stampages.eu/s/e-stampages/item/2183.html"><span class="resource-name">Antonetti, Claudia </span></a> <br/>
+                       
+                        1981-1983<br/>
+                    </h4>
+            </div>
+    </div>
+
+<? echo $resourceUrl?>
+<div class="item">
+        <div class="resource-thumbnail">
+           
+                    <a href="/e-stampages.eu/s/e-stampages/item/5595.html"><img title="https://www.nakala.fr/data/11280/153bfec7" alt="image/png thumbnail" src="/e-stampages.eu/files/square/7737f138b11dede546eb9669ce765b9a82d80a50.jpg"></a>            </div>
+    
+    <div class="resource-metadata">
+                <h4>
+                                                            
+            
+            
+                                    <a href="/e-stampages.eu/s/e-stampages/item/5595.html">THERMOS - Stele con dedica di una associazione religiosa a Dioniso  </a><br/>
+                        Thermos 16 <br/>
+                                    <a class="resource-link" href="/e-stampages.eu/s/e-stampages/item/2183.html"><span class="resource-name">Antonetti, Claudia </span></a> <br/>
+                       
+                        5536<br/>
+                    </h4>
+            </div>
+    </div>
+
+<? echo $resourceUrl?>
+<div class="item">
+        <div class="resource-thumbnail">
+           
+                    <a href="/e-stampages.eu/s/e-stampages/item/5596.html"><img title="https://www.nakala.fr/data/11280/a522e76c" alt="image/png thumbnail" src="/e-stampages.eu/files/square/0c5933a0816f02a380b00ecd903b263b38bf485f.jpg"></a>            </div>
+    
+    <div class="resource-metadata">
+                <h4>
+                                                            
+            
+            
+                                    <a href="/e-stampages.eu/s/e-stampages/item/5596.html">THERMOS - Blocco architettonico con due decreti di prossenia della federazione etolica</a><br/>
+                        Thermos 17 <br/>
+                                    <a class="resource-link" href="/e-stampages.eu/s/e-stampages/item/2183.html"><span class="resource-name">Antonetti, Claudia </span></a> <br/>
+                       
+                        1981-1983<br/>
+                    </h4>
+            </div>
+    </div>
+
+<? echo $resourceUrl?>
+<div class="item">
+        <div class="resource-thumbnail">
+           
+                    <a href="/e-stampages.eu/s/e-stampages/item/5597.html"><img title="https://www.nakala.fr/data/11280/e62d23fc" alt="image/png thumbnail" src="/e-stampages.eu/files/square/7f20027db60641fa598307f1879657769dbe9ee2.jpg"></a>            </div>
+    
+    <div class="resource-metadata">
+                <h4>
+                                                            
+            
+            
+                                    <a href="/e-stampages.eu/s/e-stampages/item/5597.html">THERMOS - Stele con decreto di politeia della federazione etolica</a><br/>
+                        Thermos 18 <br/>
+                                    <a class="resource-link" href="/e-stampages.eu/s/e-stampages/item/2183.html"><span class="resource-name">Antonetti, Claudia </span></a> <br/>
+                       
+                        1981-1983<br/>
+                    </h4>
+            </div>
+    </div>
+
+<? echo $resourceUrl?>
+<div class="item">
+        <div class="resource-thumbnail">
+           
+                    <a href="/e-stampages.eu/s/e-stampages/item/5598.html"><img title="https://www.nakala.fr/data/11280/b888ddd2" alt="image/png thumbnail" src="/e-stampages.eu/files/square/3641eebe63ed5e05f990b843b3b56218c54f529a.jpg"></a>            </div>
+    
+    <div class="resource-metadata">
+                <h4>
+                                                            
+            
+            
+                                    <a href="/e-stampages.eu/s/e-stampages/item/5598.html">THERMOS - Stele con decreto onorario</a><br/>
+                        Thermos 19 <br/>
+                                    <a class="resource-link" href="/e-stampages.eu/s/e-stampages/item/2183.html"><span class="resource-name">Antonetti, Claudia </span></a> <br/>
+                       
+                        1981-1983<br/>
+                    </h4>
+            </div>
+    </div>
+</div>
+            <!--
+            <div class="browse-footer">
+    <nav class="pagination" role="navigation">
+    No resources.</nav>
+</div>
+            -->
+        </div>
+    </div>
+
+
+
+<a href="/e-stampages.eu/s/e-stampages/item??resource_class_id=153&amp;property%5B0%5D%5Bjoiner%5D=and&amp;property%5B0%5D%5Bproperty%5D=10&amp;property%5B0%5D%5Btype%5D=in&amp;property%5B0%5D%5Btext%5D=Thermos&amp;property%5B1%5D%5Bjoiner%5D=and&amp;property%5B1%5D%5Bproperty%5D=&amp;property%5B1%5D%5Btype%5D=eq&amp;property%5B1%5D%5Btext%5D=&amp;site_id=&amp;item_set_id%5B0%5D=3724&amp;sort_by=dcterms:shortTitle&amp;sort_order=asc">Voir tous les estampages de Thermos</a>
+</div>
+</div>
+<div class="site-page-pagination">
+    <a href="/e-stampages.eu/s/e-stampages/page/collection_agrinion.html">Préc.</a>    <a href="/e-stampages.eu/s/e-stampages/page/collection_thyrreion.html">Suivant</a></div>
+        </main>
+
+        <footer>
+                        <div class="logos-pied-de-page">
+<a href="https://www.hisoma.mom.fr/" target="_blank" title="Histoire et Sources des Mondes Antiques"><img class="img-logo" src="/e-stampages.eu/files/asset/Logo_HiSoMA_Blanc.png"></a>
+
+<a href="https://www.efa.gr/" target="_blank" title="École Française d'Athènes"><img class="img-logo" src="/e-stampages.eu/files/asset/efa_logo.png"></a> 
+
+<a href="https://www.unive.it/" target="_blank" title="Università Ca' Foscari"><img class="img-logo" src="/e-stampages.eu/files/asset/CF_moeca_neg_124.png"></a>
+
+
+ <a href="https://www.mom.fr/" target="_blank" title="Maison de l'Orient et de la Méditerranée"><img class="img-logo" src="/e-stampages.eu/files/asset/logoMOM.png"></a>
+
+
+ <a href="http://www.bibliothequescientifiquenumerique.fr/bsn-5-numerisation/" target="_blank" title="Bibliothèque scientifique numérique"><img class="img-logo" src="/e-stampages.eu/files/asset/bsn_inverted_short.png"></a> 
+
+
+
+<a href="https://www.huma-num.fr/" target="_blank" title="Huma-Num"><img class="img-logo" src="/e-stampages.eu/files/asset/Logo_Huma-Num-pro_Blanc.png"></a>
+
+<a href="http://www.digitalepigraphy.org/" target="_blank" title="Digital Epigraphy and Archaeology project"><img class="img-logo" src="/e-stampages.eu/files/asset/digitalepigraphy.png"></a>
+</div>
+<div class="infos-pied-de-page">
+
+<a href="/e-stampages.eu/s/e-stampages/page/credits_rights.html" title="Crédits">Crédits &amp; droits</a>
+<a href="/e-stampages.eu/s/e-stampages/page/contacts.html" title="Contacts">Contact</a>
+
+2019-2021
+</div>                    </footer>
+        <script type="text/javascript" src="/e-stampages.eu/ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+<script type="text/javascript" src="/e-stampages.eu/application/asset/js/global.js"></script>
+<script type="text/javascript" src="/e-stampages.eu/modules/Mapping/asset/vendor/leaflet/leaflet.js"></script>
+<script type="text/javascript" src="/e-stampages.eu/modules/Mapping/asset/vendor/leaflet.markercluster/leaflet.markercluster.js"></script>
+<script type="text/javascript" src="/e-stampages.eu/modules/Mapping/asset/vendor/leaflet.providers/leaflet-providers.js"></script>
+<script type="text/javascript" src="/e-stampages.eu/modules/Mapping/asset/vendor/leaflet.groupedlayercontrol/leaflet.groupedlayercontrol.min.js"></script>
+<script type="text/javascript" src="/e-stampages.eu/modules/Mapping/asset/js/control.opacity.js"></script>
+<script type="text/javascript" src="/e-stampages.eu/modules/Mapping/asset/js/mapping-block.js"></script>
+<script type="text/javascript" src="/e-stampages.eu/modules/Search/asset/js/search.js"></script>
+<script type="text/javascript" src="/e-stampages.eu/themes/E-stampages/asset/js/custom.js"></script>    </body>
+</html>

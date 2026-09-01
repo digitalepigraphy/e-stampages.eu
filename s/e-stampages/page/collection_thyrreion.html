@@ -1,0 +1,427 @@
+<!DOCTYPE html><html lang="fr">    <head>
+        <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">        <link rel="shortcut icon" href="/e-stampages.eu/themes/E-stampages/asset/img/favicon.ico?v=1.1.2" type="image/x-icon"/>
+        <title>Thyrreion · E-stampages</title>        <link href="/e-stampages.eu/fonts.googleapis.com/css" media="screen" rel="stylesheet" type="text/css">
+<link href="/e-stampages.eu/application/asset/css/user-bar.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/e-stampages.eu/application/asset/css/iconfonts.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/e-stampages.eu/modules/Mapping/asset/vendor/leaflet/leaflet.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/e-stampages.eu/modules/Mapping/asset/vendor/leaflet.markercluster/MarkerCluster.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/e-stampages.eu/modules/Mapping/asset/vendor/leaflet.markercluster/MarkerCluster.Default.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/e-stampages.eu/modules/Mapping/asset/vendor/leaflet.groupedlayercontrol/leaflet.groupedlayercontrol.min.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/e-stampages.eu/modules/Search/asset/css/search.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/e-stampages.eu/themes/E-stampages/asset/css/style.css" media="screen" rel="stylesheet" type="text/css">                    
+            <script type="text/javascript" src="/e-stampages.eu/ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+            <script type="text/javascript" src="/e-stampages.eu/omeka/application/asset/js/global.js"></script>
+            <script type="text/javascript" src="/e-stampages.eu/omeka/themes/estampage/asset/js/centerrow.js"></script>
+            <script type="text/javascript" src="/e-stampages.eu/omeka/themes/estampage/asset/js/lightgallery.min.js"></script>
+            <script type="text/javascript" src="/e-stampages.eu/omeka/themes/estampage/asset/js/lightslider.min.js"></script>    </head>
+
+    </head>
+
+    <body class="item resource browse page">        
+
+        <header>
+                                    <a href="/e-stampages.eu/s/e-stampages" class="site-title"><h1><span class="title">E-stampages</span></h1></a>
+            
+                                  
+ <div id="search">
+<form action="/e-stampages.eu/s/e-stampages/item" id="search-form">
+    <input type="text" name="search" value="" placeholder="Recherche">
+    <button type="submit">OK</button>
+</form>
+</div>        </header>
+  	<nav id="primary_nav_wrap">
+                <ul class="navigation">
+    <li>
+        <a href="/e-stampages.eu/s/e-stampages/page/accueil.html">Accueil</a>
+    </li>
+    <li>
+        <a href="/e-stampages.eu/s/e-stampages/page/projet.html">Le projet</a>
+    </li>
+    <li>
+        <a href="/e-stampages.eu/s/e-stampages/page/les_collections.html">Les collections</a>
+        <ul>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/collection_efa.html">Histoire de la collection de l&#039;EFA</a>
+                <ul>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/coll_EFA.html">Toute la collection de l&#039;EFA</a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/collection_hisoma.html">Histoire de la collection d&#039;HiSoMA</a>
+                <ul>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/coll_HiSoMA.html">Toute la collection d&#039;HiSoMA</a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/collection_venise.html">Histoire de la collection de Ca&#039; Foscari</a>
+                <ul>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/coll_venise.html">Toute la collection de Ca&#039; Foscari</a>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+    </li>
+    <li class="active">
+        <a href="/e-stampages.eu/s/e-stampages/page/browse-by-site.html">Les estampages par provenance</a>
+        <ul>
+            <li class="active">
+                <a href="/e-stampages.eu/s/e-stampages/page/grece_centre-ouest.html">Grèce du Centre-Ouest</a>
+                <ul>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/collection_agrinion.html">Agrinion</a>
+                    </li>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/collection_thermos.html">Thermos</a>
+                    </li>
+                    <li class="active">
+                        <a href="/e-stampages.eu/s/e-stampages/page/collection_thyrreion.html">Thyrreion</a>
+                    </li>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/gco-altri_siti.html">Kallipolis - Kalydon - Naupaktos</a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/collection_thasos.html">Thasos</a>
+                <ul>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/thasos_ville.html">cité intra-muros</a>
+                    </li>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/chora_insulaire.html">territoire insulaire</a>
+                    </li>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/thasos_chronologie.html">tri selon la chronologie</a>
+                    </li>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/thasos_categories_textes.html">tri par catégorie d&#039;inscription</a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/varia_greece.html">Grèce - provenances diverses</a>
+            </li>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/sicile.html">Sicile </a>
+            </li>
+        </ul>
+    </li>
+    <li>
+        <a href="/e-stampages.eu/s/e-stampages/page/query.html">Parcourir toutes les collections</a>
+        <ul>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/tout_texte.html">selon typologie textuelle</a>
+            </li>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/tout_support.html">selon typologie du support</a>
+            </li>
+        </ul>
+    </li>
+    <li>
+        <a href="/e-stampages.eu/s/e-stampages/page/bibliographie.html">Bibliographie &amp; liens web</a>
+        <ul>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/biblio-projet.html">Bibliographie - Projet E-stampages</a>
+            </li>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/biblio-cego.html">Bibliographie - Grèce du Centre-Ouest</a>
+                <ul>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/gco_biblio_SEG.html">Notices du SEG</a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/biblio-thasos.html">Bibliographie - Thasos</a>
+                <ul>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/thasos_biblio_articles.html">Monographies et articles</a>
+                    </li>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/thasos_biblio_SEG.html">Notices du SEG</a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/bib_varia.html">Bibliographie - Varia Grèce et Sicile</a>
+                <ul>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/varia_biblio_SEG.html">Notices du SEG</a>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+    </li>
+</ul>            </nav>
+	     
+        <main>
+                        
+        <nav class="breadcrumbs"><a href="/e-stampages.eu/s/e-stampages/page/browse-by-site.html">Les estampages par provenance</a> &gt; <a href="/e-stampages.eu/s/e-stampages/page/grece_centre-ouest.html">Grèce du Centre-Ouest</a> &gt; Thyrreion</nav>
+    
+    
+<div class="blocks">
+    <h2>Thyrreion</h2><div class="mapping-map" style="height:500px;" data-markers="[]" data-data="{&quot;bounds&quot;:&quot;20.738411233474086,38.87312667474602,21.084480569411586,38.95326833388887&quot;,&quot;wms&quot;:[]}"></div>
+
+<h2><strong>I calchi di Thyrreion</strong></h2>
+
+<div> </div>
+
+<div>I 212 calchi d’iscrizioni conservate al <a href="https://gazetteer.dainst.org/place/2099941">Museo archeologico di Tirreo</a> (di cui 188 pubblicati online) costituiscono il secondo lotto significativo dell’ectipoteca veneziana. Come nel caso di quelli di Agrinio, essi rappresentano la collezione epigrafica del Museo nello sviluppo di acquisizioni dell’ultimo cinquantennio; corrispondono quindi per la maggior parte a rinvenimenti epigrafici successivi all’edizione delle iscrizioni acarnane di G. Klaffenbach <a href="https://epigraphy.packhum.org/book/9?location=11" target="_blank" rel="noreferrer noopener">(<span style="font-style:italic;">IG</span> IX I<sup>2</sup></a> 2, 1957), fino all’ultima ricognizione in loco del 2005 e sono ora editi in <a href="/e-stampages.eu/s/e-stampages/item/3798.html" target="_blank" rel="noreferrer noopener"><em>CEGO 2</em></a> (cds). L’ectipoteca veneziana completa in tal senso quella maggiore delle <em>Inscriptiones Graecae</em> della Berlin-Brandenburgische Akademie der Wissenschaften.</div>
+
+<div> </div>
+
+<div>
+<div>I calchi rispecchiano le caratteristiche della cultura epigrafica regionale, in particolare quella di Tirreo e del nord dell’Acarnania, per un arco cronologico prevalentemente di epoca ellenistica ma con una discreta rappresentatività del IV secolo a. C. e del periodo imperiale. La categoria maggiormente rappresentata è quella funeraria (75%) mentre pochi sono gli esempi di epigrafia pubblica. Significativa è la presenza di epigrafi di ambito religioso, dediche e soprattutto liste di personale cultuale o di membri di associazioni religiose databili alla tarda epoca ellenistica: una tipologia documentale, quest’ultima, che presenta una forte similarità con analoghe testimonianze epigrafiche di Ambracia e di Corcira e che permette quindi di identificarla come elemento rivelatore di una koine socio-culturale attiva nella Grecia nord-occidentale di epoca ellenistica (<a href="/e-stampages.eu/s/e-stampages/item/3787.html" target="_blank" rel="noreferrer noopener">Antonetti 2010</a>; <a href="/e-stampages.eu/s/e-stampages/item/3786.html" target="_blank" rel="noreferrer noopener">Baldassarra 2010</a>).</div>
+</div>
+<h2>Les estampages de Thyrreion</h2>
+
+<div>Les 212 estampages des inscriptions conservées au <a href="https://gazetteer.dainst.org/place/2099941">Musée archéologique de Thirio</a> (dont 188 sont ici publiés en ligne) constituent le deuxième noyau représentatif de l’ectipothèque vénitienne. Comme pour ceux d’Agrinion, ils reflètent le développement de la collection épigraphique du Musée au cours des cinquante dernières années et correspondent de ce fait principalement aux textes épigraphiques qui furent enregistrés après l’édition des inscriptions acarnaniennes de Klaffenbach <a href="https://epigraphy.packhum.org/book/9?location=11" target="_blank" rel="noreferrer noopener">(<span style="font-style:italic;">IG</span> IX I<sup>2</sup></a> 2, 1957), et jusqu’en 2005, année des dernières recherches sur le terrain. Ces textes sont aujourd’hui publiés dans le volume <a href="/e-stampages.eu/s/e-stampages/item/3798.html" target="_blank" rel="noreferrer noopener"><em>CEGO 2</em></a> (sous presse). L'ectipothèque vénitienne complète donc la collection principale, celle des <em>Inscriptiones Graecae </em>de la Berlin-Brandenburgische Akademie der Wissenschaften.</div>
+
+<div> </div>
+
+<div>Les estampages sont représentatifs des caractéristiques de la culture épigraphique régionale, en particulier celle de Thyrreion et de l’Acarnanie septentrionale : la majorité des inscriptions datent de l’époque hellénistique, celles du IV<sup>e</sup> siècle av. J.-C. et de l’époque impériale sont en nombre plus restreint.<br/>
+La catégorie de textes la plus répandue est l’inscription funéraire (75%). Il y a peu d’exemples de documents publics, mais la présence d’inscriptions à caractère religieux est significative : outre des dédicaces, il existe un certain nombre de catalogues de personnel cultuel ou de membres d'associations religieuses datés de la fin de la période hellénistique. Cette typologie documentaire présente une ressemblance marquée avec des témoignages épigraphiques semblables d'Ambracie et de Corcyre, ce qui conduit à l'identifier comme un élément caractéristique d’une <em>koine</em> socio-culturelle présente dans la Grèce du nord-ouest à l’époque hellénistique  (<a href="/e-stampages.eu/s/e-stampages/item/3787.html" target="_blank" rel="noreferrer noopener">Antonetti 2010</a> ; <a href="/e-stampages.eu/s/e-stampages/item/3786.html" target="_blank" rel="noreferrer noopener">Baldassarra 2010</a>).</div>
+<h2 style="font-style:italic;">Liens vers d'autres ressources</h2>
+
+<p><a href="https://gazetteer.dainst.org/place/2362544" target="_blank" rel="noreferrer noopener">Vers l'index géographique du DAI</a></p>
+
+<p><a href="https://topostext.org/place/389210PThy" target="_blank" rel="noreferrer noopener">Vers le répertoire Topos text</a></p>
+
+<p> </p>
+
+<hr/><div class="preview-block">
+
+
+        
+    
+<h2>La collection des estampages par numéro d'inventaire</h2>
+<!--
+<ul class="resource-list preview">
+    <li class="item resource">
+        <a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;4861"><img title="THYRREION&#x20;-&#x20;Stele&#x20;funeraria&#x20;di&#x20;Aristomeda" src="https&#x3A;&#x2F;&#x2F;www.e-stampages.eu&#x2F;files&#x2F;medium&#x2F;8c4a145818958d1748e72b1b58dd2622341f26c5.jpg" alt=""></a>        <h4><a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;4861">THYRREION - Stele funeraria di Aristomeda</a></h4>
+                <div class="description">numero di inventario</div>
+            </li>
+    <li class="item resource">
+        <a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;4862"><img title="THYRREION&#x20;-&#x20;Stele&#x20;funeraria&#x20;di&#x20;Kanthara" src="https&#x3A;&#x2F;&#x2F;www.e-stampages.eu&#x2F;files&#x2F;medium&#x2F;30e3abb87b9708436da3de3719516396b23458b6.jpg" alt=""></a>        <h4><a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;4862">THYRREION - Stele funeraria di Kanthara</a></h4>
+                <div class="description">numero di inventario</div>
+            </li>
+    <li class="item resource">
+        <a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;4863"><img title="THYRREION&#x20;-&#x20;Stele&#x20;funeraria&#x20;di&#x20;Archippos" src="https&#x3A;&#x2F;&#x2F;www.e-stampages.eu&#x2F;files&#x2F;medium&#x2F;d323fd2494558b1336b5fe5ab1a92a7a7d3c2412.jpg" alt=""></a>        <h4><a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;4863">THYRREION - Stele funeraria di Archippos</a></h4>
+                <div class="description">numero di inventario</div>
+            </li>
+    <li class="item resource">
+        <a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;4864"><img title="THYRREION&#x20;-&#x20;Stele&#x20;funeraria&#x20;di&#x20;Eutholis" src="https&#x3A;&#x2F;&#x2F;www.e-stampages.eu&#x2F;files&#x2F;medium&#x2F;d7d8d38e1378d2119e663d570fa2bd3a3f96f4bc.jpg" alt=""></a>        <h4><a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;4864">THYRREION - Stele funeraria di Eutholis</a></h4>
+                <div class="description">numero di inventario</div>
+            </li>
+    <li class="item resource">
+        <a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;4865"><img title="THYRREION&#x20;-&#x20;Stele&#x20;funeraria&#x20;plurima" src="https&#x3A;&#x2F;&#x2F;www.e-stampages.eu&#x2F;files&#x2F;medium&#x2F;e341af7dcaa8ff6eaa7804c34af54b177550b601.jpg" alt=""></a>        <h4><a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;4865">THYRREION - Stele funeraria plurima</a></h4>
+                <div class="description">numero di inventario</div>
+            </li>
+    <li class="item resource">
+        <a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;4866"><img title="THYRREION&#x20;-&#x20;Stele&#x20;funeraria&#x20;di&#x20;Epikrates&#x20;figlio&#x20;di&#x20;Eupolemos" src="https&#x3A;&#x2F;&#x2F;www.e-stampages.eu&#x2F;files&#x2F;medium&#x2F;c62b8df29a9ba02c3cd7416fffdfc2f9794a96ea.jpg" alt=""></a>        <h4><a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;4866">THYRREION - Stele funeraria di Epikrates figlio di Eupolemos</a></h4>
+                <div class="description">numero di inventario</div>
+            </li>
+</ul>
+    
+    -->
+    
+    <div class="browse-list-wrapper">
+        <div class="browse-list">
+           
+          <!--  <div class="search-results-header">
+
+</div>
+          -->
+            
+        
+            <!-- 
+            
+                    'title' => sprintf($this->translatePlural('%s item', '%s items', $totalCount), $totalCount),
+               
+            -->
+            <h3></h3>
+
+<div class="resource-list">
+    
+<? echo $resourceUrl?>
+<div class="item">
+        <div class="resource-thumbnail">
+           
+                    <a href="/e-stampages.eu/s/e-stampages/item/4861.html"><img title="https://www.nakala.fr/data/11280/43c97990" alt="image/png thumbnail" src="/e-stampages.eu/files/square/8c4a145818958d1748e72b1b58dd2622341f26c5.jpg"></a>            </div>
+    
+    <div class="resource-metadata">
+                <h4>
+                                                            
+            
+            
+                                    <a href="/e-stampages.eu/s/e-stampages/item/4861.html">THYRREION - Stele funeraria di Aristomeda</a><br/>
+                        Thyrreion 1 <br/>
+                                    <a class="resource-link" href="/e-stampages.eu/s/e-stampages/item/2183.html"><span class="resource-name">Antonetti, Claudia </span></a> <br/>
+                       
+                        1981-1985<br/>
+                    </h4>
+            </div>
+    </div>
+
+<? echo $resourceUrl?>
+<div class="item">
+        <div class="resource-thumbnail">
+           
+                    <a href="/e-stampages.eu/s/e-stampages/item/4862.html"><img title="https://www.nakala.fr/data/11280/46d0237b" alt="image/png thumbnail" src="/e-stampages.eu/files/square/30e3abb87b9708436da3de3719516396b23458b6.jpg"></a>            </div>
+    
+    <div class="resource-metadata">
+                <h4>
+                                                            
+            
+            
+                                    <a href="/e-stampages.eu/s/e-stampages/item/4862.html">THYRREION - Stele funeraria di Kanthara</a><br/>
+                        Thyrreion 2 <br/>
+                                    <a class="resource-link" href="/e-stampages.eu/s/e-stampages/item/2183.html"><span class="resource-name">Antonetti, Claudia </span></a> <br/>
+                       
+                        1981-1985<br/>
+                    </h4>
+            </div>
+    </div>
+
+<? echo $resourceUrl?>
+<div class="item">
+        <div class="resource-thumbnail">
+           
+                    <a href="/e-stampages.eu/s/e-stampages/item/4863.html"><img title="https://www.nakala.fr/data/11280/cb8e2561" alt="image/png thumbnail" src="/e-stampages.eu/files/square/d323fd2494558b1336b5fe5ab1a92a7a7d3c2412.jpg"></a>            </div>
+    
+    <div class="resource-metadata">
+                <h4>
+                                                            
+            
+            
+                                    <a href="/e-stampages.eu/s/e-stampages/item/4863.html">THYRREION - Stele funeraria di Archippos</a><br/>
+                        Thyrreion 3 <br/>
+                                    <a class="resource-link" href="/e-stampages.eu/s/e-stampages/item/2183.html"><span class="resource-name">Antonetti, Claudia </span></a> <br/>
+                       
+                        1981-1985<br/>
+                    </h4>
+            </div>
+    </div>
+
+<? echo $resourceUrl?>
+<div class="item">
+        <div class="resource-thumbnail">
+           
+                    <a href="/e-stampages.eu/s/e-stampages/item/4864.html"><img title="https://www.nakala.fr/data/11280/041849ce" alt="image/png thumbnail" src="/e-stampages.eu/files/square/d7d8d38e1378d2119e663d570fa2bd3a3f96f4bc.jpg"></a>            </div>
+    
+    <div class="resource-metadata">
+                <h4>
+                                                            
+            
+            
+                                    <a href="/e-stampages.eu/s/e-stampages/item/4864.html">THYRREION - Stele funeraria di Eutholis</a><br/>
+                        Thyrreion 4 <br/>
+                                    <a class="resource-link" href="/e-stampages.eu/s/e-stampages/item/2183.html"><span class="resource-name">Antonetti, Claudia </span></a> <br/>
+                       
+                        1981-1985<br/>
+                    </h4>
+            </div>
+    </div>
+
+<? echo $resourceUrl?>
+<div class="item">
+        <div class="resource-thumbnail">
+           
+                    <a href="/e-stampages.eu/s/e-stampages/item/4865.html"><img title="https://www.nakala.fr/data/11280/1667e980" alt="image/png thumbnail" src="/e-stampages.eu/files/square/e341af7dcaa8ff6eaa7804c34af54b177550b601.jpg"></a>            </div>
+    
+    <div class="resource-metadata">
+                <h4>
+                                                            
+            
+            
+                                    <a href="/e-stampages.eu/s/e-stampages/item/4865.html">THYRREION - Stele funeraria plurima</a><br/>
+                        Thyrreion 5 <br/>
+                                    <a class="resource-link" href="/e-stampages.eu/s/e-stampages/item/2183.html"><span class="resource-name">Antonetti, Claudia </span></a> <br/>
+                       
+                        1981-1985<br/>
+                    </h4>
+            </div>
+    </div>
+
+<? echo $resourceUrl?>
+<div class="item">
+        <div class="resource-thumbnail">
+           
+                    <a href="/e-stampages.eu/s/e-stampages/item/4866.html"><img title="https://www.nakala.fr/data/11280/2ea2806b" alt="image/png thumbnail" src="/e-stampages.eu/files/square/c62b8df29a9ba02c3cd7416fffdfc2f9794a96ea.jpg"></a>            </div>
+    
+    <div class="resource-metadata">
+                <h4>
+                                                            
+            
+            
+                                    <a href="/e-stampages.eu/s/e-stampages/item/4866.html">THYRREION - Stele funeraria di Epikrates figlio di Eupolemos</a><br/>
+                        Thyrreion 6B <br/>
+                                    <a class="resource-link" href="/e-stampages.eu/s/e-stampages/item/2183.html"><span class="resource-name">Antonetti, Claudia </span></a> <br/>
+                       
+                        1981-1985<br/>
+                    </h4>
+            </div>
+    </div>
+</div>
+            <!--
+            <div class="browse-footer">
+    <nav class="pagination" role="navigation">
+    No resources.</nav>
+</div>
+            -->
+        </div>
+    </div>
+
+
+
+<a href="/e-stampages.eu/s/e-stampages/item??resource_class_id=&amp;property%5B0%5D%5Bjoiner%5D=and&amp;property%5B0%5D%5Bproperty%5D=&amp;property%5B0%5D%5Btype%5D=eq&amp;property%5B0%5D%5Btext%5D=&amp;site_id=&amp;item_set_id%5B0%5D=3718&amp;sort_by=dcterms:shortTitle&amp;sort_order=asc">Voir tous les estampages de Thyrreion</a>
+</div>
+</div>
+<div class="site-page-pagination">
+    <a href="/e-stampages.eu/s/e-stampages/page/collection_thermos.html">Préc.</a>    <a href="/e-stampages.eu/s/e-stampages/page/gco-altri_siti.html">Suivant</a></div>
+        </main>
+
+        <footer>
+                        <div class="logos-pied-de-page">
+<a href="https://www.hisoma.mom.fr/" target="_blank" title="Histoire et Sources des Mondes Antiques"><img class="img-logo" src="/e-stampages.eu/files/asset/Logo_HiSoMA_Blanc.png"></a>
+
+<a href="https://www.efa.gr/" target="_blank" title="École Française d'Athènes"><img class="img-logo" src="/e-stampages.eu/files/asset/efa_logo.png"></a> 
+
+<a href="https://www.unive.it/" target="_blank" title="Università Ca' Foscari"><img class="img-logo" src="/e-stampages.eu/files/asset/CF_moeca_neg_124.png"></a>
+
+
+ <a href="https://www.mom.fr/" target="_blank" title="Maison de l'Orient et de la Méditerranée"><img class="img-logo" src="/e-stampages.eu/files/asset/logoMOM.png"></a>
+
+
+ <a href="http://www.bibliothequescientifiquenumerique.fr/bsn-5-numerisation/" target="_blank" title="Bibliothèque scientifique numérique"><img class="img-logo" src="/e-stampages.eu/files/asset/bsn_inverted_short.png"></a> 
+
+
+
+<a href="https://www.huma-num.fr/" target="_blank" title="Huma-Num"><img class="img-logo" src="/e-stampages.eu/files/asset/Logo_Huma-Num-pro_Blanc.png"></a>
+
+<a href="http://www.digitalepigraphy.org/" target="_blank" title="Digital Epigraphy and Archaeology project"><img class="img-logo" src="/e-stampages.eu/files/asset/digitalepigraphy.png"></a>
+</div>
+<div class="infos-pied-de-page">
+
+<a href="/e-stampages.eu/s/e-stampages/page/credits_rights.html" title="Crédits">Crédits &amp; droits</a>
+<a href="/e-stampages.eu/s/e-stampages/page/contacts.html" title="Contacts">Contact</a>
+
+2019-2021
+</div>                    </footer>
+        <script type="text/javascript" src="/e-stampages.eu/ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+<script type="text/javascript" src="/e-stampages.eu/application/asset/js/global.js"></script>
+<script type="text/javascript" src="/e-stampages.eu/modules/Mapping/asset/vendor/leaflet/leaflet.js"></script>
+<script type="text/javascript" src="/e-stampages.eu/modules/Mapping/asset/vendor/leaflet.markercluster/leaflet.markercluster.js"></script>
+<script type="text/javascript" src="/e-stampages.eu/modules/Mapping/asset/vendor/leaflet.providers/leaflet-providers.js"></script>
+<script type="text/javascript" src="/e-stampages.eu/modules/Mapping/asset/vendor/leaflet.groupedlayercontrol/leaflet.groupedlayercontrol.min.js"></script>
+<script type="text/javascript" src="/e-stampages.eu/modules/Mapping/asset/js/control.opacity.js"></script>
+<script type="text/javascript" src="/e-stampages.eu/modules/Mapping/asset/js/mapping-block.js"></script>
+<script type="text/javascript" src="/e-stampages.eu/modules/Search/asset/js/search.js"></script>
+<script type="text/javascript" src="/e-stampages.eu/themes/E-stampages/asset/js/custom.js"></script>    </body>
+</html>

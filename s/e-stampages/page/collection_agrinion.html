@@ -1,0 +1,426 @@
+<!DOCTYPE html><html lang="fr">    <head>
+        <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">        <link rel="shortcut icon" href="/e-stampages.eu/themes/E-stampages/asset/img/favicon.ico?v=1.1.2" type="image/x-icon"/>
+        <title>Agrinion · E-stampages</title>        <link href="/e-stampages.eu/fonts.googleapis.com/css" media="screen" rel="stylesheet" type="text/css">
+<link href="/e-stampages.eu/application/asset/css/user-bar.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/e-stampages.eu/application/asset/css/iconfonts.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/e-stampages.eu/modules/Mapping/asset/vendor/leaflet/leaflet.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/e-stampages.eu/modules/Mapping/asset/vendor/leaflet.markercluster/MarkerCluster.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/e-stampages.eu/modules/Mapping/asset/vendor/leaflet.markercluster/MarkerCluster.Default.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/e-stampages.eu/modules/Mapping/asset/vendor/leaflet.groupedlayercontrol/leaflet.groupedlayercontrol.min.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/e-stampages.eu/modules/Search/asset/css/search.css" media="screen" rel="stylesheet" type="text/css">
+<link href="/e-stampages.eu/themes/E-stampages/asset/css/style.css" media="screen" rel="stylesheet" type="text/css">                    
+            <script type="text/javascript" src="/e-stampages.eu/ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+            <script type="text/javascript" src="/e-stampages.eu/omeka/application/asset/js/global.js"></script>
+            <script type="text/javascript" src="/e-stampages.eu/omeka/themes/estampage/asset/js/centerrow.js"></script>
+            <script type="text/javascript" src="/e-stampages.eu/omeka/themes/estampage/asset/js/lightgallery.min.js"></script>
+            <script type="text/javascript" src="/e-stampages.eu/omeka/themes/estampage/asset/js/lightslider.min.js"></script>    </head>
+
+    </head>
+
+    <body class="item resource browse page">        
+
+        <header>
+                                    <a href="/e-stampages.eu/s/e-stampages" class="site-title"><h1><span class="title">E-stampages</span></h1></a>
+            
+                                  
+ <div id="search">
+<form action="/e-stampages.eu/s/e-stampages/item" id="search-form">
+    <input type="text" name="search" value="" placeholder="Recherche">
+    <button type="submit">OK</button>
+</form>
+</div>        </header>
+  	<nav id="primary_nav_wrap">
+                <ul class="navigation">
+    <li>
+        <a href="/e-stampages.eu/s/e-stampages/page/accueil.html">Accueil</a>
+    </li>
+    <li>
+        <a href="/e-stampages.eu/s/e-stampages/page/projet.html">Le projet</a>
+    </li>
+    <li>
+        <a href="/e-stampages.eu/s/e-stampages/page/les_collections.html">Les collections</a>
+        <ul>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/collection_efa.html">Histoire de la collection de l&#039;EFA</a>
+                <ul>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/coll_EFA.html">Toute la collection de l&#039;EFA</a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/collection_hisoma.html">Histoire de la collection d&#039;HiSoMA</a>
+                <ul>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/coll_HiSoMA.html">Toute la collection d&#039;HiSoMA</a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/collection_venise.html">Histoire de la collection de Ca&#039; Foscari</a>
+                <ul>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/coll_venise.html">Toute la collection de Ca&#039; Foscari</a>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+    </li>
+    <li class="active">
+        <a href="/e-stampages.eu/s/e-stampages/page/browse-by-site.html">Les estampages par provenance</a>
+        <ul>
+            <li class="active">
+                <a href="/e-stampages.eu/s/e-stampages/page/grece_centre-ouest.html">Grèce du Centre-Ouest</a>
+                <ul>
+                    <li class="active">
+                        <a href="/e-stampages.eu/s/e-stampages/page/collection_agrinion.html">Agrinion</a>
+                    </li>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/collection_thermos.html">Thermos</a>
+                    </li>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/collection_thyrreion.html">Thyrreion</a>
+                    </li>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/gco-altri_siti.html">Kallipolis - Kalydon - Naupaktos</a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/collection_thasos.html">Thasos</a>
+                <ul>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/thasos_ville.html">cité intra-muros</a>
+                    </li>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/chora_insulaire.html">territoire insulaire</a>
+                    </li>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/thasos_chronologie.html">tri selon la chronologie</a>
+                    </li>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/thasos_categories_textes.html">tri par catégorie d&#039;inscription</a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/varia_greece.html">Grèce - provenances diverses</a>
+            </li>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/sicile.html">Sicile </a>
+            </li>
+        </ul>
+    </li>
+    <li>
+        <a href="/e-stampages.eu/s/e-stampages/page/query.html">Parcourir toutes les collections</a>
+        <ul>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/tout_texte.html">selon typologie textuelle</a>
+            </li>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/tout_support.html">selon typologie du support</a>
+            </li>
+        </ul>
+    </li>
+    <li>
+        <a href="/e-stampages.eu/s/e-stampages/page/bibliographie.html">Bibliographie &amp; liens web</a>
+        <ul>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/biblio-projet.html">Bibliographie - Projet E-stampages</a>
+            </li>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/biblio-cego.html">Bibliographie - Grèce du Centre-Ouest</a>
+                <ul>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/gco_biblio_SEG.html">Notices du SEG</a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/biblio-thasos.html">Bibliographie - Thasos</a>
+                <ul>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/thasos_biblio_articles.html">Monographies et articles</a>
+                    </li>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/thasos_biblio_SEG.html">Notices du SEG</a>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <a href="/e-stampages.eu/s/e-stampages/page/bib_varia.html">Bibliographie - Varia Grèce et Sicile</a>
+                <ul>
+                    <li>
+                        <a href="/e-stampages.eu/s/e-stampages/page/varia_biblio_SEG.html">Notices du SEG</a>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+    </li>
+</ul>            </nav>
+	     
+        <main>
+                        
+        <nav class="breadcrumbs"><a href="/e-stampages.eu/s/e-stampages/page/browse-by-site.html">Les estampages par provenance</a> &gt; <a href="/e-stampages.eu/s/e-stampages/page/grece_centre-ouest.html">Grèce du Centre-Ouest</a> &gt; Agrinion</nav>
+    
+    
+<div class="blocks">
+    <h2>Agrinion</h2><div class="mapping-map" style="height:500px;" data-markers="[]" data-data="{&quot;bounds&quot;:&quot;21.14937544576538,38.517549061739984,21.659553058070067,38.678541582058195&quot;,&quot;wms&quot;:[]}"></div>
+
+<h2>I calchi di Agrinio</h2>
+
+<div>I 189 calchi d’iscrizioni conservate al <a href="https://gazetteer.dainst.org/place/2108451" target="_blank" rel="noreferrer noopener">Museo archeologico di Agrinio</a> costituiscono un esempio significativo dell’intera ectipoteca veneziana : 142 sono quelli publicati online. Essi rappresentano la collezione epigrafica del Museo nello sviluppo crescente di acquisizioni dell’ultimo cinquantennio e corrispondono ai testi epigrafici censiti fino all’ultima ricognizione <span style="font-style:italic;">in loco</span> del 2005: si tratta prevalentemente di rinvenimenti successivi alle edizioni delle iscrizioni etolichee acarnane di G. Klaffenbach <a href="https://epigraphy.packhum.org/book/9?location=11" target="_blank" rel="noreferrer noopener">(<span style="font-style:italic;">IG</span> IX I<sup>2</sup></a> 1 e 2, 1932 e 1957), ora editi in <em><a href="http://193.48.137.62/omeka/s/e-stampages/item/1480" target="_blank" rel="noreferrer noopener">CEGO I</a></em> (2018). L’ectipoteca veneziana completa in tal senso quella delle <span style="font-style:italic;">Inscriptiones Graecae</span> della Berlin-Brandenburgische Akademie der Wissenschaften.</div>
+
+<div> </div>
+
+<div>I calchi rispecchiano bene le caratteristiche della cultura epigrafica regionale, in particolare quella dell’Etolia centrale a sud del Lago di Triconide e dell’Acarnania meridionale, per un arco cronologico prevalentemente di III/II secolo a. C. con rari esempi di epoca arcaica e imperiale. La categoria maggiormente rappresentata è quella funeraria (60%); si rinvengono pochi esemplari di epigrafia pubblica e una discreta presenza di epigrafi di ambito religioso, soprattutto liste cultuali e dediche; l’epigrafia di natura privata è rappresentata da manomissioni e da qualche contratto.</div>
+<h2>Les estampages d'Agrinion</h2>
+
+<div>Les 189 estampages des inscriptions qui sont conservées au <a href="https://gazetteer.dainst.org/place/2108451" target="_blank" rel="noreferrer noopener">Musée archéologique d’Agrinion</a> constituent un échantillon représentatif de l’ectipothèque vénitienne dans son ensemble, 142 sont ici publiés en ligne. Ils illustrent le développement croissant de la collection épigraphique du Musée au cours des cinquante dernières années et correspondent aux textes épigraphiques enregistrés jusqu’en 2005, année des dernières recherches sur le terrain. Il s’agit principalement de découvertes intervenues après les éditions des inscriptions étoliennes et acarnaniennes de Klaffenbach <a href="https://epigraphy.packhum.org/book/9?location=11" target="_blank" rel="noreferrer noopener">(<span style="font-style:italic;">IG</span> IX I<sup>2</sup></a> 1 et 2, 1932 et 1957), aujourd’hui publiées dans <em><a href="http://193.48.137.62/omeka/s/e-stampages/item/1480" target="_blank" rel="noreferrer noopener">CEGO I </a></em>(2018). L'ectipothèque vénitienne complète de ce fait celle des <span style="font-style:italic;">Inscriptiones Graecae</span> de la Berlin-Brandenburgische Akademie der Wissenschaften.</div>
+
+<div> </div>
+
+<div>Les estampages reflètent bien les caractéristiques de la culture épigraphique régionale, en particulier celle de l’Étolie centrale, au sud du Lac de Trichonis et de l’Acarnanie méridionale, la majorité des inscriptions datant des III<sup>e</sup> et II<sup>e</sup> siècles avant J.-C., avec de rares exemples d’époque archaïque et impériale.</div>
+
+<div>La catégorie de textes la plus répandue est l’inscription funéraire (60%). Il y a peu d’exemples de documents publics, les inscriptions à caractère religieux sont peu nombreux, hormis des listes cultuelles et des dédicaces. L'épigraphie privée est représentée par des affranchissements et des contrats.</div>
+
+<div> </div>
+<h2 style="font-style:italic;">Liens vers d'autres ressources</h2>
+
+<p><a href="https://gazetteer.dainst.org/place/2361309" target="_blank" rel="noreferrer noopener">Vers l'index géographique du DAI</a></p>
+
+<p><a href="https://topostext.org/place/386214PAgr" target="_blank" rel="noreferrer noopener">Vers le répertoire Topos text</a></p>
+
+<p> </p>
+
+<hr/><div class="preview-block">
+
+
+        
+    
+<h2>La collection des estampages par numéro d'inventaire</h2>
+<!--
+<ul class="resource-list preview">
+    <li class="item resource">
+        <a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;2194"><img title="AGRINION&#x20;-&#x20;Stele&#x20;con&#x20;contratto&#x20;tra&#x20;privati" src="https&#x3A;&#x2F;&#x2F;www.e-stampages.eu&#x2F;files&#x2F;medium&#x2F;6a06c0c6c827567d5c8cb56b3d8b995cf399d2cc.jpg" alt=""></a>        <h4><a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;2194">AGRINION - Stele con contratto tra privati</a></h4>
+                <div class="description">numero di inventario</div>
+            </li>
+    <li class="item resource">
+        <a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;2195"><img title="AGRINION&#x20;-&#x20;Stele&#x20;con&#x20;epigramma&#x20;funerario" src="https&#x3A;&#x2F;&#x2F;www.e-stampages.eu&#x2F;files&#x2F;medium&#x2F;805bb8ac52d2aef7dc32ffb21e8e0e71dca4a6f9.jpg" alt=""></a>        <h4><a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;2195">AGRINION - Stele con epigramma funerario</a></h4>
+                <div class="description">numero di inventario</div>
+            </li>
+    <li class="item resource">
+        <a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;2196"><img title="AGRINION&#x20;-&#x20;Blocco&#x20;architettonico&#x20;con&#x20;manomissione" src="https&#x3A;&#x2F;&#x2F;www.e-stampages.eu&#x2F;files&#x2F;medium&#x2F;4362a8ca73e486d5c9c36fd3ac6172c2541884b6.jpg" alt=""></a>        <h4><a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;2196">AGRINION - Blocco architettonico con manomissione</a></h4>
+                <div class="description">numero di inventario</div>
+            </li>
+    <li class="item resource">
+        <a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;2197"><img title="AGRINION&#x20;-&#x20;Blocco&#x20;architettonico&#x20;con&#x20;manomissione" src="https&#x3A;&#x2F;&#x2F;www.e-stampages.eu&#x2F;files&#x2F;medium&#x2F;5282526f98d36069c6341780059078d6eaec54a8.jpg" alt=""></a>        <h4><a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;2197">AGRINION - Blocco architettonico con manomissione</a></h4>
+                <div class="description">numero di inventario</div>
+            </li>
+    <li class="item resource">
+        <a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;2198"><img title="AGRINION&#x20;-&#x20;Stele&#x20;funeraria&#x20;di&#x20;Athanes&#x20;figlio&#x20;di&#x20;Dionysios" src="https&#x3A;&#x2F;&#x2F;www.e-stampages.eu&#x2F;files&#x2F;medium&#x2F;1314df28fe010a54eca08b8045c1ac38626f5a3b.jpg" alt=""></a>        <h4><a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;2198">AGRINION - Stele funeraria di Athanes figlio di Dionysios</a></h4>
+                <div class="description">numero di inventario</div>
+            </li>
+    <li class="item resource">
+        <a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;2199"><img title="AGRINION&#x20;-&#x20;Stele&#x20;con&#x20;epigramma&#x20;funerario" src="https&#x3A;&#x2F;&#x2F;www.e-stampages.eu&#x2F;files&#x2F;medium&#x2F;b40a80e5d1dce03aad888caea0b932a2aceaa9d9.jpg" alt=""></a>        <h4><a href="&#x2F;s&#x2F;e-stampages&#x2F;item&#x2F;2199">AGRINION - Stele con epigramma funerario</a></h4>
+                <div class="description">numero di inventario</div>
+            </li>
+</ul>
+    
+    -->
+    
+    <div class="browse-list-wrapper">
+        <div class="browse-list">
+           
+          <!--  <div class="search-results-header">
+
+</div>
+          -->
+            
+        
+            <!-- 
+            
+                    'title' => sprintf($this->translatePlural('%s item', '%s items', $totalCount), $totalCount),
+               
+            -->
+            <h3></h3>
+
+<div class="resource-list">
+    
+<? echo $resourceUrl?>
+<div class="item">
+        <div class="resource-thumbnail">
+           
+                    <a href="/e-stampages.eu/s/e-stampages/item/2194.html"><img title="https://www.nakala.fr/data/11280/1d5713bb" alt="image/png thumbnail" src="/e-stampages.eu/files/square/6a06c0c6c827567d5c8cb56b3d8b995cf399d2cc.jpg"></a>            </div>
+    
+    <div class="resource-metadata">
+                <h4>
+                                                            
+            
+            
+                                    <a href="/e-stampages.eu/s/e-stampages/item/2194.html">AGRINION - Stele con contratto tra privati</a><br/>
+                        Agrinion 001 <br/>
+                                    <a class="resource-link" href="/e-stampages.eu/s/e-stampages/item/2183.html"><span class="resource-name">Antonetti, Claudia </span></a> <br/>
+                       
+                        1981-1985<br/>
+                    </h4>
+            </div>
+    </div>
+
+<? echo $resourceUrl?>
+<div class="item">
+        <div class="resource-thumbnail">
+           
+                    <a href="/e-stampages.eu/s/e-stampages/item/2195.html"><img title="https://www.nakala.fr/data/11280/dda6f87b" alt="image/png thumbnail" src="/e-stampages.eu/files/square/805bb8ac52d2aef7dc32ffb21e8e0e71dca4a6f9.jpg"></a>            </div>
+    
+    <div class="resource-metadata">
+                <h4>
+                                                            
+            
+            
+                                    <a href="/e-stampages.eu/s/e-stampages/item/2195.html">AGRINION - Stele con epigramma funerario</a><br/>
+                        Agrinion 002 <br/>
+                                    <a class="resource-link" href="/e-stampages.eu/s/e-stampages/item/2183.html"><span class="resource-name">Antonetti, Claudia </span></a> <br/>
+                       
+                        1981-1985<br/>
+                    </h4>
+            </div>
+    </div>
+
+<? echo $resourceUrl?>
+<div class="item">
+        <div class="resource-thumbnail">
+           
+                    <a href="/e-stampages.eu/s/e-stampages/item/2196.html"><img title="https://www.nakala.fr/data/11280/a6a37fc7" alt="image/png thumbnail" src="/e-stampages.eu/files/square/4362a8ca73e486d5c9c36fd3ac6172c2541884b6.jpg"></a>            </div>
+    
+    <div class="resource-metadata">
+                <h4>
+                                                            
+            
+            
+                                    <a href="/e-stampages.eu/s/e-stampages/item/2196.html">AGRINION - Blocco architettonico con manomissione</a><br/>
+                        Agrinion 003 <br/>
+                                    <a class="resource-link" href="/e-stampages.eu/s/e-stampages/item/2183.html"><span class="resource-name">Antonetti, Claudia </span></a> <br/>
+                       
+                        1981-1985<br/>
+                    </h4>
+            </div>
+    </div>
+
+<? echo $resourceUrl?>
+<div class="item">
+        <div class="resource-thumbnail">
+           
+                    <a href="/e-stampages.eu/s/e-stampages/item/2197.html"><img title="https://www.nakala.fr/data/11280/66af6d6d" alt="image/png thumbnail" src="/e-stampages.eu/files/square/5282526f98d36069c6341780059078d6eaec54a8.jpg"></a>            </div>
+    
+    <div class="resource-metadata">
+                <h4>
+                                                            
+            
+            
+                                    <a href="/e-stampages.eu/s/e-stampages/item/2197.html">AGRINION - Blocco architettonico con manomissione</a><br/>
+                        Agrinion 004 <br/>
+                                    <a class="resource-link" href="/e-stampages.eu/s/e-stampages/item/2183.html"><span class="resource-name">Antonetti, Claudia </span></a> <br/>
+                       
+                        1981-1985<br/>
+                    </h4>
+            </div>
+    </div>
+
+<? echo $resourceUrl?>
+<div class="item">
+        <div class="resource-thumbnail">
+           
+                    <a href="/e-stampages.eu/s/e-stampages/item/2198.html"><img title="https://www.nakala.fr/data/11280/511f01bf" alt="image/png thumbnail" src="/e-stampages.eu/files/square/1314df28fe010a54eca08b8045c1ac38626f5a3b.jpg"></a>            </div>
+    
+    <div class="resource-metadata">
+                <h4>
+                                                            
+            
+            
+                                    <a href="/e-stampages.eu/s/e-stampages/item/2198.html">AGRINION - Stele funeraria di Athanes figlio di Dionysios</a><br/>
+                        Agrinion 005 <br/>
+                                    <a class="resource-link" href="/e-stampages.eu/s/e-stampages/item/2183.html"><span class="resource-name">Antonetti, Claudia </span></a> <br/>
+                       
+                        1981-1985<br/>
+                    </h4>
+            </div>
+    </div>
+
+<? echo $resourceUrl?>
+<div class="item">
+        <div class="resource-thumbnail">
+           
+                    <a href="/e-stampages.eu/s/e-stampages/item/2199.html"><img title="https://www.nakala.fr/data/11280/eeae9de8" alt="image/png thumbnail" src="/e-stampages.eu/files/square/b40a80e5d1dce03aad888caea0b932a2aceaa9d9.jpg"></a>            </div>
+    
+    <div class="resource-metadata">
+                <h4>
+                                                            
+            
+            
+                                    <a href="/e-stampages.eu/s/e-stampages/item/2199.html">AGRINION - Stele con epigramma funerario</a><br/>
+                        Agrinion 006 <br/>
+                                    <a class="resource-link" href="/e-stampages.eu/s/e-stampages/item/2183.html"><span class="resource-name">Antonetti, Claudia </span></a> <br/>
+                       
+                        1981-1985<br/>
+                    </h4>
+            </div>
+    </div>
+</div>
+            <!--
+            <div class="browse-footer">
+    <nav class="pagination" role="navigation">
+    No resources.</nav>
+</div>
+            -->
+        </div>
+    </div>
+
+
+
+<a href="/e-stampages.eu/s/e-stampages/item??resource_class_id=153&amp;property%5B0%5D%5Bjoiner%5D=and&amp;property%5B0%5D%5Bproperty%5D=10&amp;property%5B0%5D%5Btype%5D=in&amp;property%5B0%5D%5Btext%5D=Agrinion&amp;property%5B1%5D%5Bjoiner%5D=and&amp;property%5B1%5D%5Bproperty%5D=&amp;property%5B1%5D%5Btype%5D=eq&amp;property%5B1%5D%5Btext%5D=&amp;site_id=&amp;item_set_id%5B0%5D=1281&amp;sort_by=dcterms:identifier&amp;sort_order=asc">Voir tous les estampages d&#039;Agrinion</a>
+</div>
+</div>
+<div class="site-page-pagination">
+    <a href="/e-stampages.eu/s/e-stampages/page/grece_centre-ouest.html">Préc.</a>    <a href="/e-stampages.eu/s/e-stampages/page/collection_thermos.html">Suivant</a></div>
+        </main>
+
+        <footer>
+                        <div class="logos-pied-de-page">
+<a href="https://www.hisoma.mom.fr/" target="_blank" title="Histoire et Sources des Mondes Antiques"><img class="img-logo" src="/e-stampages.eu/files/asset/Logo_HiSoMA_Blanc.png"></a>
+
+<a href="https://www.efa.gr/" target="_blank" title="École Française d'Athènes"><img class="img-logo" src="/e-stampages.eu/files/asset/efa_logo.png"></a> 
+
+<a href="https://www.unive.it/" target="_blank" title="Università Ca' Foscari"><img class="img-logo" src="/e-stampages.eu/files/asset/CF_moeca_neg_124.png"></a>
+
+
+ <a href="https://www.mom.fr/" target="_blank" title="Maison de l'Orient et de la Méditerranée"><img class="img-logo" src="/e-stampages.eu/files/asset/logoMOM.png"></a>
+
+
+ <a href="http://www.bibliothequescientifiquenumerique.fr/bsn-5-numerisation/" target="_blank" title="Bibliothèque scientifique numérique"><img class="img-logo" src="/e-stampages.eu/files/asset/bsn_inverted_short.png"></a> 
+
+
+
+<a href="https://www.huma-num.fr/" target="_blank" title="Huma-Num"><img class="img-logo" src="/e-stampages.eu/files/asset/Logo_Huma-Num-pro_Blanc.png"></a>
+
+<a href="http://www.digitalepigraphy.org/" target="_blank" title="Digital Epigraphy and Archaeology project"><img class="img-logo" src="/e-stampages.eu/files/asset/digitalepigraphy.png"></a>
+</div>
+<div class="infos-pied-de-page">
+
+<a href="/e-stampages.eu/s/e-stampages/page/credits_rights.html" title="Crédits">Crédits &amp; droits</a>
+<a href="/e-stampages.eu/s/e-stampages/page/contacts.html" title="Contacts">Contact</a>
+
+2019-2021
+</div>                    </footer>
+        <script type="text/javascript" src="/e-stampages.eu/ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+<script type="text/javascript" src="/e-stampages.eu/application/asset/js/global.js"></script>
+<script type="text/javascript" src="/e-stampages.eu/modules/Mapping/asset/vendor/leaflet/leaflet.js"></script>
+<script type="text/javascript" src="/e-stampages.eu/modules/Mapping/asset/vendor/leaflet.markercluster/leaflet.markercluster.js"></script>
+<script type="text/javascript" src="/e-stampages.eu/modules/Mapping/asset/vendor/leaflet.providers/leaflet-providers.js"></script>
+<script type="text/javascript" src="/e-stampages.eu/modules/Mapping/asset/vendor/leaflet.groupedlayercontrol/leaflet.groupedlayercontrol.min.js"></script>
+<script type="text/javascript" src="/e-stampages.eu/modules/Mapping/asset/js/control.opacity.js"></script>
+<script type="text/javascript" src="/e-stampages.eu/modules/Mapping/asset/js/mapping-block.js"></script>
+<script type="text/javascript" src="/e-stampages.eu/modules/Search/asset/js/search.js"></script>
+<script type="text/javascript" src="/e-stampages.eu/themes/E-stampages/asset/js/custom.js"></script>    </body>
+</html>
