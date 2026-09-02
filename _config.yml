@@ -1,0 +1,3 @@
+include:
+  - "db/heightmaps/_*.png"
+  - "db/heightmaps/_*.xml"
